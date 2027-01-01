@@ -1,0 +1,6 @@
+{
+  "name": "Horizon OS",
+  "description": "Step-by-step beginner companion guide to build, brand, secure, and package your custom Ubuntu LTS Horizon OS in VirtualBox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

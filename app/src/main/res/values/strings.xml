@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Horizon OS</string>
+    <string name="nav_roadmap">Roadmap</string>
+    <string name="nav_branding">Branding</string>
+    <string name="nav_security">Security</string>
+    <string name="nav_guide">Guide</string>
+    <string name="hero_badge">UBUNTU LTS BUILDER</string>
+    <string name="hero_title">Build Horizon OS</string>
+    <string name="hero_subtitle">One beginner-friendly step at a time, tested safely in VirtualBox.</string>
+    <string name="setup_card_title">Your Computer &amp; Experience</string>
+    <string name="setup_card_cta">Customize my plan</string>
+    <string name="copied_to_clipboard">Command copied</string>
+    <string name="copy_command">Copy command</string>
+    <string name="in_simple_words">In simple words</string>
+    <string name="expected_result">How to confirm it worked</string>
+    <string name="confirm_step_done">Yes, it worked — Mark complete</string>
+    <string name="step_completed">Confirmed complete</string>
+    <string name="mark_incomplete">Undo confirmation</string>
+    <string name="warning_banner_title">Safety warning</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_horizon_logo">Horizon OS logo</string>
+    <string name="cd_hero_banner">Horizon OS sunrise artwork</string>
+    <string name="cd_boot_preview">Boot screen preview backdrop</string>
+    <string name="cd_wallpaper_preview">Desktop wallpaper preview</string>
+    <string name="cd_copy_command">Copy terminal command</string>
+    <string name="cd_edit_setup">Edit computer specs and experience</string>
+    <string name="cd_search_glossary">Search Linux terms</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>
